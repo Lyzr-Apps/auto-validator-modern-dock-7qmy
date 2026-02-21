@@ -1,0 +1,28 @@
+{
+  "agent_name": "Data Quality Agent",
+  "agent_id": "6999965483d9dff0252dd8f8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "file_output": true,
+  "response_schema": {
+    "summary": {
+      "total_rows": "integer",
+      "rows_cleaned": "integer",
+      "rows_flagged": "integer",
+      "rows_removed": "integer"
+    },
+    "errors": [
+      {
+        "row_number": "integer",
+        "column": "string",
+        "issue": "string",
+        "severity": "string (critical|warning|info)",
+        "action_taken": "string"
+      }
+    ],
+    "clean_data": "array of row objects",
+    "column_headers": "array of strings",
+    "columns_modified": "array of strings"
+  }
+}

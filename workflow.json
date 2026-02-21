@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "File Upload", "nodeCategory": "input"},
+    {"id": "data_quality_agent", "type": "Agent", "label": "Data Quality Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Clean Dataset + Report", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "data_quality_agent"},
+    {"source": "data_quality_agent", "target": "output_node"}
+  ]
+}

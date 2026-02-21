@@ -1,0 +1,68 @@
+{
+  "agent_name": "Data Quality Agent",
+  "agent_id": "6999965483d9dff0252dd8f8",
+  "description": "Accepts uploaded raw data files, applies standardized formatting rules (date formats, naming conventions, trimming whitespace, case normalization) and data type validation (numeric, string, date, boolean checks), flags and auto-corrects fixable errors, removes or quarantines invalid entries, organizes records systematically, and produces a clean dataset with an accompanying validation summary report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_rows": "number",
+      "rows_cleaned": "number",
+      "rows_flagged": "number",
+      "rows_removed": "number"
+    },
+    "errors": [
+      {
+        "row_number": "number",
+        "column": "string",
+        "issue": "string",
+        "severity": "string",
+        "action_taken": "string"
+      }
+    ],
+    "clean_data": [
+      {}
+    ],
+    "column_headers": [
+      "string"
+    ],
+    "columns_modified": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "summary": {
+      "total_rows": 0,
+      "rows_cleaned": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0
+    },
+    "errors": [
+      {
+        "row_number": 0,
+        "column": "sample string",
+        "issue": "sample string",
+        "severity": "sample string",
+        "action_taken": "sample string"
+      }
+    ],
+    "clean_data": [
+      {}
+    ],
+    "column_headers": [
+      "sample string"
+    ],
+    "columns_modified": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

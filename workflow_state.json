@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "data_quality_agent": {
+      "agent_id": "6999965483d9dff0252dd8f8",
+      "name": "Data Quality Agent",
+      "type": "single",
+      "file_output": true
+    }
+  }
+}
